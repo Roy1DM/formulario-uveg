@@ -1,0 +1,145 @@
+/* ===== Selector de ELEMENTO (reset general) ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== Selector de ELEMENTO: body ===== */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background-color: #667eea; /* Background del cuerpo */
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* ===== Selector de CLASE: contenedor ===== */
+.contenedor {
+    width: 100%;
+    max-width: 500px;
+}
+
+/* ===== Selector de CLASE: formulario ===== */
+.formulario {
+    background-color: #ffffff; /* Background del formulario */
+    padding: 30px;
+    border: 2px solid #764ba2; /* Borde del formulario */
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== Selector de ELEMENTO: h1 ===== */
+h1 {
+    font-family: 'Georgia', serif;
+    font-size: 1.6rem;
+    color: #333333;
+    text-align: center;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #667eea; /* Borde inferior decorativo */
+}
+
+/* ===== Selector de CLASE: campo ===== */
+.campo {
+    margin-bottom: 18px;
+    border: none;
+}
+
+/* ===== Selector de ELEMENTO: label ===== */
+label {
+    display: block;
+    margin-bottom: 6px;
+    color: #555555;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+/* ===== Selector de ELEMENTO: inputs y textarea ===== */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    background-color: #f9f9f9; /* Background de los campos */
+    border: 1px solid #cccccc; /* Borde de los campos */
+    border-radius: 6px;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 1rem;
+    color: #333333;
+    transition: border-color 0.3s, background-color 0.3s;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #667eea;
+    background-color: #ffffff;
+}
+
+/* ===== Selector de ELEMENTO: textarea (refuerzo de borde) ===== */
+textarea {
+    border: 2px solid #cccccc; /* Borde más visible para textarea */
+    resize: vertical;
+    min-height: 80px;
+}
+
+/* ===== Selector de ID: descripcion ===== */
+#descripcion {
+    font-style: italic;
+    color: #444444;
+}
+
+/* ===== Selector de ID: nombre y apellido ===== */
+#nombre,
+#apellido {
+    text-transform: capitalize;
+}
+
+/* ===== Selector de ELEMENTO: legend ===== */
+legend {
+    color: #555555;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* ===== Selector de CLASE: checkbox-grupo ===== */
+.checkbox-grupo {
+    background-color: #f0f0f7; /* Background distinto para la sección de intereses */
+    padding: 12px;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.checkbox-grupo label {
+    font-weight: normal;
+    cursor: pointer;
+    color: #333333;
+}
+
+/* ===== Selector de CLASE: boton ===== */
+.boton {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #667eea, #764ba2); /* Background del botón */
+    color: #ffffff;
+    border: 2px solid #764ba2; /* Borde del botón */
+    border-radius: 6px;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.3s;
+}
+
+.boton:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, #764ba2, #667eea);
+}

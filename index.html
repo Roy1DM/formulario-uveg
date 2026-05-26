@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de la persona Usuaria</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="contenedor">
+        <form id="formularioRegistro" class="formulario">
+            <h1>Registro de la persona Usuaria</h1>
+
+            <div class="campo">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div>
+
+            <div class="campo">
+                <label for="apellido">Apellido:</label>
+                <input type="text" id="apellido" name="apellido" required>
+            </div>
+
+            <div class="campo">
+                <label for="correo">Correo Electrónico:</label>
+                <input type="email" id="correo" name="correo" required>
+            </div>
+
+            <div class="campo">
+                <label for="contrasena">Contraseña:</label>
+                <input type="password" id="contrasena" name="contrasena" required>
+            </div>
+
+            <div class="campo">
+                <label for="descripcion">Descripción:</label>
+                <textarea id="descripcion" name="descripcion" rows="4" placeholder="Cuéntanos un poco sobre ti..."></textarea>
+            </div>
+
+            <fieldset class="campo">
+                <legend>Intereses:</legend>
+                <div class="checkbox-grupo">
+                    <label>
+                        <input type="checkbox" name="intereses" value="Tecnología"> Tecnología
+                    </label>
+                    <label>
+                        <input type="checkbox" name="intereses" value="Arte"> Arte
+                    </label>
+                    <label>
+                        <input type="checkbox" name="intereses" value="Deporte"> Deporte
+                    </label>
+                </div>
+            </fieldset>
+
+            <button type="submit" class="boton">Registrarse</button>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
